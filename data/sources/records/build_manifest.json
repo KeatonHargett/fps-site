@@ -11,69 +11,69 @@
   "data/sources/records/cfbd/records_2023.json": "e3f42e9308b8fc924907fbc36a16c49b8f7a7180a7f3610f01d6bd6e124c4584",
   "data/sources/records/cfbd/records_2024.json": "9bc71da07009f6f8dec199f8e3beafb375e726cef9ddd7b3d563f1f9aeadbe43",
   "data/sources/records/cfbd/records_2025.json": "5f6a13eb243cfa08be89f7d06491fa45307a92f7e5985cff058dec82b84095b5",
-  "data/sources/records/cfbd/records_2026.json": "0961bc2a9946d49e09d11b9125e2d1e5727fb519bb19c61f7032113763e4f6fc"
+  "data/sources/records/cfbd/records_2026.json": "5f6f4d312e1e828b2ac3a23a23fcbf9c881672c6620c8b37d084af8a22058b03"
  },
  "teams": {
   "Air Force": {
    "official": [
-    450,
-    359,
+    451,
+    360,
     13
    ],
    "onField": [
-    450,
-    359,
+    451,
+    360,
     13
    ],
    "baseline": "wikipedia"
   },
   "Akron": {
    "official": [
-    535,
-    617,
+    536,
+    618,
     36
    ],
    "onField": [
-    535,
-    617,
+    536,
+    618,
     36
    ],
    "baseline": "wikipedia"
   },
   "Alabama": {
    "official": [
-    993,
-    347,
+    995,
+    348,
     43
    ],
    "onField": [
-    1022,
-    338,
+    1024,
+    339,
     44
    ],
    "baseline": "wikipedia"
   },
   "Appalachian St.": {
    "official": [
-    680,
-    372,
+    682,
+    373,
     29
    ],
    "onField": [
-    680,
-    372,
+    682,
+    373,
     29
    ],
    "baseline": "wikipedia"
   },
   "Arizona": {
    "official": [
-    653,
+    655,
     514,
     33
    ],
    "onField": [
-    653,
+    655,
     514,
     33
    ],
@@ -82,12 +82,12 @@
   "Arizona St.": {
    "official": [
     653,
-    436,
+    438,
     24
    ],
    "onField": [
     663,
-    436,
+    438,
     24
    ],
    "baseline": "wikipedia"
@@ -95,50 +95,50 @@
   "Arkansas": {
    "official": [
     753,
-    561,
+    563,
     40
    ],
    "onField": [
     752,
-    562,
+    564,
     40
    ],
    "baseline": "wikipedia"
   },
   "Arkansas St.": {
    "official": [
-    515,
-    542,
+    516,
+    543,
     37
    ],
    "onField": [
-    525,
-    542,
+    526,
+    543,
     37
    ],
    "baseline": "wikipedia"
   },
   "Army": {
    "official": [
-    751,
-    557,
+    753,
+    558,
     51
    ],
    "onField": [
-    751,
-    557,
+    753,
+    558,
     51
    ],
    "baseline": "wikipedia"
   },
   "Auburn": {
    "official": [
-    815,
+    817,
     489,
     47
    ],
    "onField": [
-    812,
+    814,
     491,
     48
    ],
@@ -147,12 +147,12 @@
   "Ball St.": {
    "official": [
     486,
-    480,
+    482,
     32
    ],
    "onField": [
     486,
-    480,
+    482,
     32
    ],
    "baseline": "override"
@@ -160,38 +160,38 @@
   "Baylor": {
    "official": [
     644,
-    618,
+    620,
     44
    ],
    "onField": [
     644,
-    618,
+    620,
     44
    ],
    "baseline": "wikipedia"
   },
   "Boise St.": {
    "official": [
-    520,
-    195,
+    522,
+    197,
     2
    ],
    "onField": [
-    520,
-    195,
+    522,
+    197,
     2
    ],
    "baseline": "wikipedia"
   },
   "Boston College": {
    "official": [
-    707,
-    547,
+    708,
+    548,
     37
    ],
    "onField": [
-    707,
-    547,
+    708,
+    548,
     37
    ],
    "baseline": "wikipedia"
@@ -199,37 +199,37 @@
   "Bowling Green": {
    "official": [
     576,
-    447,
+    449,
     52
    ],
    "onField": [
     576,
-    447,
+    449,
     52
    ],
    "baseline": "wikipedia"
   },
   "Buffalo": {
    "official": [
-    429,
-    571,
+    431,
+    573,
     28
    ],
    "onField": [
-    429,
-    571,
+    431,
+    573,
     28
    ],
    "baseline": "wikipedia"
   },
   "BYU": {
    "official": [
-    647,
+    650,
     449,
     26
    ],
    "onField": [
-    647,
+    650,
     449,
     26
    ],
@@ -237,26 +237,26 @@
   },
   "California": {
    "official": [
-    708,
-    589,
+    709,
+    590,
     51
    ],
    "onField": [
-    712,
-    589,
+    713,
+    590,
     51
    ],
    "baseline": "wikipedia"
   },
   "Central Michigan": {
    "official": [
-    663,
-    469,
+    664,
+    470,
     36
    ],
    "onField": [
-    663,
-    469,
+    664,
+    470,
     36
    ],
    "baseline": "wikipedia"
@@ -264,37 +264,37 @@
   "Charlotte": {
    "official": [
     52,
-    114,
+    116,
     0
    ],
    "onField": [
     52,
-    114,
+    116,
     0
    ],
    "baseline": "wikipedia"
   },
   "Cincinnati": {
    "official": [
-    676,
-    625,
+    677,
+    627,
     51
    ],
    "onField": [
-    676,
-    625,
+    677,
+    627,
     51
    ],
    "baseline": "wikipedia"
   },
   "Clemson": {
    "official": [
-    821,
+    823,
     486,
     45
    ],
    "onField": [
-    821,
+    823,
     486,
     45
    ],
@@ -303,25 +303,25 @@
   "Coastal Carolina": {
    "official": [
     182,
-    109,
+    111,
     0
    ],
    "onField": [
     182,
-    109,
+    111,
     0
    ],
    "baseline": "wikipedia"
   },
   "Colorado": {
    "official": [
-    739,
-    563,
+    740,
+    564,
     36
    ],
    "onField": [
-    739,
-    563,
+    740,
+    564,
     36
    ],
    "baseline": "wikipedia"
@@ -329,24 +329,24 @@
   "Colorado St.": {
    "official": [
     552,
-    638,
+    640,
     33
    ],
    "onField": [
     552,
-    638,
+    640,
     33
    ],
    "baseline": "wikipedia"
   },
   "Connecticut": {
    "official": [
-    544,
+    547,
     622,
     38
    ],
    "onField": [
-    544,
+    547,
     622,
     38
    ],
@@ -354,13 +354,13 @@
   },
   "Delaware": {
    "official": [
-    751,
-    496,
+    752,
+    497,
     43
    ],
    "onField": [
-    751,
-    496,
+    752,
+    497,
     43
    ],
    "baseline": "override"
@@ -368,76 +368,76 @@
   "Duke": {
    "official": [
     563,
-    568,
+    570,
     31
    ],
    "onField": [
     563,
-    568,
+    570,
     31
    ],
    "baseline": "wikipedia"
   },
   "East Carolina": {
    "official": [
-    483,
-    467,
+    484,
+    468,
     12
    ],
    "onField": [
-    483,
-    467,
+    484,
+    468,
     12
    ],
    "baseline": "wikipedia"
   },
   "Eastern Michigan": {
    "official": [
-    503,
-    644,
+    504,
+    645,
     47
    ],
    "onField": [
-    503,
-    644,
+    504,
+    645,
     47
    ],
    "baseline": "wikipedia"
   },
   "FAU": {
    "official": [
-    135,
-    176,
+    137,
+    177,
     0
    ],
    "onField": [
-    135,
-    176,
+    137,
+    177,
     0
    ],
    "baseline": "wikipedia"
   },
   "FIU": {
    "official": [
-    103,
-    190,
+    104,
+    191,
     0
    ],
    "onField": [
-    108,
-    190,
+    109,
+    191,
     0
    ],
    "baseline": "wikipedia"
   },
   "Florida": {
    "official": [
-    776,
+    778,
     462,
     40
    ],
    "onField": [
-    776,
+    778,
     462,
     40
    ],
@@ -446,37 +446,37 @@
   "Florida St.": {
    "official": [
     593,
-    303,
+    305,
     17
    ],
    "onField": [
     604,
-    304,
+    306,
     17
    ],
    "baseline": "wikipedia"
   },
   "Fresno St.": {
    "official": [
-    665,
-    462,
+    667,
+    463,
     27
    ],
    "onField": [
-    663,
-    464,
+    665,
+    465,
     27
    ],
    "baseline": "wikipedia"
   },
   "Georgia": {
    "official": [
-    913,
+    916,
     435,
     54
    ],
    "onField": [
-    913,
+    916,
     435,
     54
    ],
@@ -484,12 +484,12 @@
   },
   "Georgia Southern": {
    "official": [
-    438,
+    441,
     268,
     10
    ],
    "onField": [
-    438,
+    441,
     268,
     10
    ],
@@ -498,12 +498,12 @@
   "Georgia St.": {
    "official": [
     70,
-    131,
+    133,
     0
    ],
    "onField": [
     70,
-    131,
+    133,
     0
    ],
    "baseline": "wikipedia"
@@ -511,37 +511,37 @@
   "Georgia Tech": {
    "official": [
     775,
-    557,
+    559,
     43
    ],
    "onField": [
     776,
-    557,
+    559,
     43
    ],
    "baseline": "wikipedia"
   },
   "Hawaii": {
    "official": [
-    600,
-    510,
+    601,
+    511,
     25
    ],
    "onField": [
-    600,
-    510,
+    601,
+    511,
     25
    ],
    "baseline": "wikipedia"
   },
   "Houston": {
    "official": [
-    493,
+    495,
     408,
     15
    ],
    "onField": [
-    493,
+    495,
     408,
     15
    ],
@@ -550,37 +550,37 @@
   "Illinois": {
    "official": [
     657,
-    636,
+    638,
     50
    ],
    "onField": [
     657,
-    636,
+    638,
     50
    ],
    "baseline": "wikipedia"
   },
   "Indiana": {
    "official": [
-    543,
-    716,
+    545,
+    718,
     44
    ],
    "onField": [
-    542,
-    717,
+    544,
+    719,
     44
    ],
    "baseline": "wikipedia"
   },
   "Iowa": {
    "official": [
-    714,
+    717,
     587,
     39
    ],
    "onField": [
-    718,
+    721,
     587,
     39
    ],
@@ -588,25 +588,25 @@
   },
   "Iowa St.": {
    "official": [
-    590,
-    690,
+    591,
+    691,
     46
    ],
    "onField": [
-    590,
-    690,
+    591,
+    691,
     46
    ],
    "baseline": "wikipedia"
   },
   "Jacksonville St.": {
    "official": [
-    637,
+    640,
     435,
     39
    ],
    "onField": [
-    637,
+    640,
     435,
     39
    ],
@@ -614,12 +614,12 @@
   },
   "James Madison": {
    "official": [
-    398,
+    399,
     230,
     4
    ],
    "onField": [
-    398,
+    399,
     230,
     4
    ],
@@ -628,12 +628,12 @@
   "Kansas": {
    "official": [
     619,
-    699,
+    701,
     58
    ],
    "onField": [
     619,
-    699,
+    701,
     58
    ],
    "baseline": "wikipedia"
@@ -641,25 +641,25 @@
   "Kansas St.": {
    "official": [
     589,
-    686,
+    688,
     42
    ],
    "onField": [
     588,
-    687,
+    689,
     42
    ],
    "baseline": "wikipedia"
   },
   "Kennesaw St.": {
    "official": [
-    87,
-    50,
+    89,
+    51,
     0
    ],
    "onField": [
-    87,
-    50,
+    89,
+    51,
     0
    ],
    "baseline": "wikipedia"
@@ -667,50 +667,50 @@
   "Kent St.": {
    "official": [
     374,
-    621,
+    623,
     28
    ],
    "onField": [
     374,
-    621,
+    623,
     28
    ],
    "baseline": "wikipedia"
   },
   "Kentucky": {
    "official": [
-    659,
-    665,
+    660,
+    666,
     44
    ],
    "onField": [
-    668,
-    666,
+    669,
+    667,
     44
    ],
    "baseline": "wikipedia"
   },
   "Liberty": {
    "official": [
-    320,
-    267,
+    322,
+    268,
     4
    ],
    "onField": [
-    320,
-    267,
+    322,
+    268,
     4
    ],
    "baseline": "wikipedia"
   },
   "Louisiana Lafayette": {
    "official": [
-    588,
+    590,
     594,
     34
    ],
    "onField": [
-    610,
+    612,
     594,
     34
    ],
@@ -719,63 +719,63 @@
   "Louisiana Monroe": {
    "official": [
     335,
-    488,
+    490,
     8
    ],
    "onField": [
     335,
-    488,
+    490,
     8
    ],
    "baseline": "wikipedia"
   },
   "Louisiana Tech": {
    "official": [
-    661,
-    511,
+    662,
+    513,
     37
    ],
    "onField": [
-    660,
-    512,
+    661,
+    514,
     37
    ],
    "baseline": "wikipedia"
   },
   "Louisville": {
    "official": [
-    575,
-    507,
+    576,
+    508,
     17
    ],
    "onField": [
-    573,
-    509,
+    574,
+    510,
     17
    ],
    "baseline": "wikipedia"
   },
   "LSU": {
    "official": [
-    828,
-    448,
+    829,
+    449,
     47
    ],
    "onField": [
-    863,
-    450,
+    864,
+    451,
     47
    ],
    "baseline": "wikipedia"
   },
   "Marshall": {
    "official": [
-    648,
+    650,
     586,
     47
    ],
    "onField": [
-    648,
+    650,
     586,
     47
    ],
@@ -784,12 +784,12 @@
   "Maryland": {
    "official": [
     689,
-    646,
+    648,
     43
    ],
    "onField": [
     689,
-    646,
+    648,
     43
    ],
    "baseline": "wikipedia"
@@ -797,37 +797,37 @@
   "Memphis": {
    "official": [
     560,
-    546,
+    548,
     33
    ],
    "onField": [
     559,
-    547,
+    549,
     33
    ],
    "baseline": "wikipedia"
   },
   "Miami": {
    "official": [
-    695,
-    395,
+    698,
+    396,
     19
    ],
    "onField": [
-    695,
-    395,
+    698,
+    396,
     19
    ],
    "baseline": "wikipedia"
   },
   "Miami (OH)": {
    "official": [
-    746,
+    748,
     500,
     44
    ],
    "onField": [
-    745,
+    747,
     501,
     44
    ],
@@ -835,64 +835,64 @@
   },
   "Michigan": {
    "official": [
-    1026,
-    367,
+    1027,
+    368,
     36
    ],
    "onField": [
-    1026,
-    367,
+    1027,
+    368,
     36
    ],
    "baseline": "wikipedia"
   },
   "Michigan St.": {
    "official": [
-    728,
-    509,
+    729,
+    510,
     44
    ],
    "onField": [
-    747,
-    504,
+    748,
+    505,
     44
    ],
    "baseline": "wikipedia"
   },
   "Middle Tennessee": {
    "official": [
-    618,
-    486,
+    620,
+    487,
     28
    ],
    "onField": [
-    618,
-    486,
+    620,
+    487,
     28
    ],
    "baseline": "wikipedia"
   },
   "Minnesota": {
    "official": [
-    754,
-    558,
+    755,
+    559,
     44
    ],
    "onField": [
-    754,
-    558,
+    755,
+    559,
     44
    ],
    "baseline": "wikipedia"
   },
   "Ole Miss": {
    "official": [
-    704,
+    706,
     556,
     35
    ],
    "onField": [
-    733,
+    735,
     560,
     35
    ],
@@ -900,26 +900,26 @@
   },
   "Mississippi St.": {
    "official": [
-    597,
-    633,
+    598,
+    634,
     39
    ],
    "onField": [
-    622,
-    615,
+    623,
+    616,
     40
    ],
    "baseline": "wikipedia"
   },
   "Missouri": {
    "official": [
-    735,
-    602,
+    736,
+    603,
     52
    ],
    "onField": [
-    744,
-    602,
+    745,
+    603,
     52
    ],
    "baseline": "wikipedia"
@@ -927,63 +927,63 @@
   "Missouri St.": {
    "official": [
     511,
-    557,
+    559,
     39
    ],
    "onField": [
     511,
-    557,
+    559,
     39
    ],
    "baseline": "override"
   },
   "Navy": {
    "official": [
-    762,
-    611,
+    764,
+    612,
     57
    ],
    "onField": [
-    762,
-    611,
+    764,
+    612,
     57
    ],
    "baseline": "wikipedia"
   },
   "Nebraska": {
    "official": [
-    937,
-    440,
+    938,
+    441,
     40
    ],
    "onField": [
-    937,
-    440,
+    938,
+    441,
     40
    ],
    "baseline": "wikipedia"
   },
   "Nevada": {
    "official": [
-    587,
-    546,
+    588,
+    547,
     33
    ],
    "onField": [
-    586,
-    547,
+    587,
+    548,
     33
    ],
    "baseline": "wikipedia"
   },
   "New Mexico": {
    "official": [
-    521,
+    524,
     653,
     31
    ],
    "onField": [
-    521,
+    524,
     653,
     31
    ],
@@ -992,89 +992,89 @@
   "New Mexico St.": {
    "official": [
     465,
-    695,
+    697,
     30
    ],
    "onField": [
     464,
-    696,
+    698,
     30
    ],
    "baseline": "wikipedia"
   },
   "North Carolina": {
    "official": [
-    744,
-    589,
+    745,
+    590,
     54
    ],
    "onField": [
-    760,
-    589,
+    761,
+    590,
     54
    ],
    "baseline": "wikipedia"
   },
   "North Carolina St.": {
    "official": [
-    656,
-    617,
+    657,
+    618,
     55
    ],
    "onField": [
-    656,
-    617,
+    657,
+    618,
     55
    ],
    "baseline": "wikipedia"
   },
   "North Texas": {
    "official": [
-    567,
-    553,
+    569,
+    555,
     33
    ],
    "onField": [
-    565,
-    555,
+    567,
+    557,
     33
    ],
    "baseline": "wikipedia"
   },
   "Northern Illinois": {
    "official": [
-    622,
-    551,
+    623,
+    552,
     51
    ],
    "onField": [
-    622,
-    551,
+    623,
+    552,
     51
    ],
    "baseline": "wikipedia"
   },
   "Northwestern": {
    "official": [
-    583,
-    720,
+    584,
+    721,
     44
    ],
    "onField": [
-    582,
-    721,
+    583,
+    722,
     44
    ],
    "baseline": "wikipedia"
   },
   "Notre Dame": {
    "official": [
-    981,
+    983,
     342,
     42
    ],
    "onField": [
-    1002,
+    1004,
     343,
     42
    ],
@@ -1082,38 +1082,38 @@
   },
   "Ohio": {
    "official": [
-    630,
-    594,
+    631,
+    595,
     48
    ],
    "onField": [
-    630,
-    594,
+    631,
+    595,
     48
    ],
    "baseline": "wikipedia"
   },
   "Ohio St.": {
    "official": [
-    997,
-    340,
+    998,
+    341,
     53
    ],
    "onField": [
-    1009,
-    340,
+    1010,
+    341,
     53
    ],
    "baseline": "wikipedia"
   },
   "Oklahoma": {
    "official": [
-    966,
+    968,
     355,
     53
    ],
    "onField": [
-    966,
+    968,
     355,
     53
    ],
@@ -1121,12 +1121,12 @@
   },
   "Oklahoma St.": {
    "official": [
-    647,
+    649,
     596,
     48
    ],
    "onField": [
-    647,
+    649,
     596,
     48
    ],
@@ -1135,37 +1135,37 @@
   "Old Dominion": {
    "official": [
     110,
-    96,
+    98,
     0
    ],
    "onField": [
     110,
-    96,
+    98,
     0
    ],
    "baseline": "wikipedia"
   },
   "Oregon": {
    "official": [
-    738,
-    517,
+    739,
+    518,
     46
    ],
    "onField": [
-    738,
-    517,
+    739,
+    518,
     46
    ],
    "baseline": "wikipedia"
   },
   "Oregon St.": {
    "official": [
-    576,
+    578,
     651,
     50
    ],
    "onField": [
-    575,
+    577,
     652,
     50
    ],
@@ -1173,13 +1173,13 @@
   },
   "Penn St.": {
    "official": [
-    956,
-    422,
+    957,
+    423,
     41
    ],
    "onField": [
-    956,
-    422,
+    957,
+    423,
     41
    ],
    "baseline": "wikipedia"
@@ -1187,12 +1187,12 @@
   "Pittsburgh": {
    "official": [
     782,
-    575,
+    577,
     42
    ],
    "onField": [
     782,
-    575,
+    577,
     42
    ],
    "baseline": "wikipedia"
@@ -1200,38 +1200,38 @@
   "Purdue": {
    "official": [
     647,
-    625,
+    627,
     48
    ],
    "onField": [
     646,
-    626,
+    628,
     48
    ],
    "baseline": "wikipedia"
   },
   "Rice": {
    "official": [
-    502,
-    677,
+    503,
+    678,
     32
    ],
    "onField": [
-    501,
-    678,
+    502,
+    679,
     32
    ],
    "baseline": "wikipedia"
   },
   "Rutgers": {
    "official": [
-    685,
-    716,
+    686,
+    717,
     42
    ],
    "onField": [
-    685,
-    716,
+    686,
+    717,
     42
    ],
    "baseline": "wikipedia"
@@ -1239,25 +1239,25 @@
   "Sam Houston St.": {
    "official": [
     584,
-    510,
+    512,
     34
    ],
    "onField": [
     584,
-    510,
+    512,
     34
    ],
    "baseline": "wikipedia"
   },
   "San Diego St.": {
    "official": [
-    609,
-    465,
+    610,
+    467,
     32
    ],
    "onField": [
-    607,
-    467,
+    608,
+    469,
     32
    ],
    "baseline": "wikipedia"
@@ -1265,12 +1265,12 @@
   "San José St.": {
    "official": [
     532,
-    560,
+    562,
     38
    ],
    "onField": [
     531,
-    561,
+    563,
     38
    ],
    "baseline": "wikipedia"
@@ -1278,25 +1278,25 @@
   "SMU": {
    "official": [
     560,
-    570,
+    572,
     54
    ],
    "onField": [
     564,
-    576,
+    578,
     54
    ],
    "baseline": "wikipedia"
   },
   "South Alabama": {
    "official": [
-    99,
-    111,
+    101,
+    112,
     0
    ],
    "onField": [
-    99,
-    111,
+    101,
+    112,
     0
    ],
    "baseline": "wikipedia"
@@ -1304,50 +1304,50 @@
   "South Carolina": {
    "official": [
     654,
-    628,
+    630,
     44
    ],
    "onField": [
     653,
-    629,
+    631,
     44
    ],
    "baseline": "wikipedia"
   },
   "South Florida": {
    "official": [
-    190,
-    168,
+    191,
+    169,
     0
    ],
    "onField": [
-    190,
-    168,
+    191,
+    169,
     0
    ],
    "baseline": "wikipedia"
   },
   "Southern Miss": {
    "official": [
-    624,
-    484,
+    625,
+    485,
     26
    ],
    "onField": [
-    621,
-    487,
+    622,
+    488,
     26
    ],
    "baseline": "wikipedia"
   },
   "Stanford": {
    "official": [
-    682,
+    684,
     518,
     49
    ],
    "onField": [
-    682,
+    684,
     518,
     49
    ],
@@ -1356,12 +1356,12 @@
   "Syracuse": {
    "official": [
     761,
-    594,
+    596,
     49
    ],
    "onField": [
     772,
-    594,
+    596,
     49
    ],
    "baseline": "wikipedia"
@@ -1369,51 +1369,51 @@
   "TCU": {
    "official": [
     708,
-    587,
+    589,
     57
    ],
    "onField": [
     708,
-    587,
+    589,
     57
    ],
    "baseline": "wikipedia"
   },
   "Temple": {
    "official": [
-    504,
-    641,
+    505,
+    642,
     52
    ],
    "onField": [
-    504,
-    641,
+    505,
+    642,
     52
    ],
    "baseline": "wikipedia"
   },
   "Tennessee": {
    "official": [
-    891,
-    424,
+    893,
+    425,
     53
    ],
    "onField": [
-    901,
-    424,
+    903,
+    425,
     54
    ],
    "baseline": "wikipedia"
   },
   "Texas": {
    "official": [
-    979,
-    400,
+    982,
+    401,
     33
    ],
    "onField": [
-    979,
-    400,
+    982,
+    401,
     33
    ],
    "baseline": "wikipedia"
@@ -1421,50 +1421,50 @@
   "Texas A&M": {
    "official": [
     801,
-    517,
+    519,
     48
    ],
    "onField": [
     801,
-    517,
+    519,
     48
    ],
    "baseline": "wikipedia"
   },
   "Texas St.": {
    "official": [
-    554,
-    515,
+    556,
+    516,
     25
    ],
    "onField": [
-    554,
-    515,
+    556,
+    516,
     25
    ],
    "baseline": "wikipedia"
   },
   "Texas Tech": {
    "official": [
-    626,
-    489,
+    628,
+    491,
     32
    ],
    "onField": [
-    626,
-    489,
+    628,
+    491,
     32
    ],
    "baseline": "wikipedia"
   },
   "Toledo": {
    "official": [
-    604,
+    607,
     464,
     24
    ],
    "onField": [
-    603,
+    606,
     465,
     24
    ],
@@ -1473,38 +1473,38 @@
   "Troy": {
    "official": [
     591,
-    451,
+    453,
     28
    ],
    "onField": [
     591,
-    451,
+    453,
     28
    ],
    "baseline": "wikipedia"
   },
   "Tulane": {
    "official": [
-    590,
-    685,
+    591,
+    686,
     38
    ],
    "onField": [
-    591,
-    684,
+    592,
+    685,
     38
    ],
    "baseline": "wikipedia"
   },
   "Tulsa": {
    "official": [
-    660,
-    555,
+    662,
+    556,
     27
    ],
    "onField": [
-    660,
-    555,
+    662,
+    556,
     27
    ],
    "baseline": "wikipedia"
@@ -1512,25 +1512,25 @@
   "UAB": {
    "official": [
     185,
-    208,
+    210,
     2
    ],
    "onField": [
     185,
-    208,
+    210,
     2
    ],
    "baseline": "wikipedia"
   },
   "UCF": {
    "official": [
-    307,
-    254,
+    308,
+    255,
     1
    ],
    "onField": [
-    307,
-    254,
+    308,
+    255,
     1
    ],
    "baseline": "wikipedia"
@@ -1538,37 +1538,37 @@
   "UCLA": {
    "official": [
     655,
-    462,
+    465,
     37
    ],
    "onField": [
     655,
-    462,
+    465,
     37
    ],
    "baseline": "wikipedia"
   },
   "UMass": {
    "official": [
-    587,
-    666,
+    588,
+    667,
     50
    ],
    "onField": [
-    587,
-    666,
+    588,
+    667,
     50
    ],
    "baseline": "wikipedia"
   },
   "UNLV": {
    "official": [
-    279,
+    281,
     397,
     4
    ],
    "onField": [
-    297,
+    299,
     379,
     4
    ],
@@ -1576,12 +1576,12 @@
   },
   "USC": {
    "official": [
-    898,
+    900,
     381,
     54
    ],
    "onField": [
-    912,
+    914,
     382,
     54
    ],
@@ -1589,12 +1589,12 @@
   },
   "Utah": {
    "official": [
-    745,
+    748,
     491,
     31
    ],
    "onField": [
-    745,
+    748,
     491,
     31
    ],
@@ -1602,13 +1602,13 @@
   },
   "Utah St.": {
    "official": [
-    587,
     588,
+    589,
     31
    ],
    "onField": [
-    585,
-    590,
+    586,
+    591,
     31
    ],
    "baseline": "wikipedia"
@@ -1616,24 +1616,24 @@
   "UTEP": {
    "official": [
     416,
-    662,
+    664,
     30
    ],
    "onField": [
     416,
-    662,
+    664,
     30
    ],
    "baseline": "wikipedia"
   },
   "UTSA": {
    "official": [
-    106,
+    109,
     89,
     0
    ],
    "onField": [
-    106,
+    109,
     89,
     0
    ],
@@ -1642,24 +1642,24 @@
   "Vanderbilt": {
    "official": [
     639,
-    680,
+    682,
     50
    ],
    "onField": [
     638,
-    681,
+    683,
     50
    ],
    "baseline": "wikipedia"
   },
   "Virginia": {
    "official": [
-    704,
+    706,
     657,
     48
    ],
    "onField": [
-    704,
+    706,
     657,
     48
    ],
@@ -1668,24 +1668,24 @@
   "Virginia Tech": {
    "official": [
     787,
-    525,
+    527,
     46
    ],
    "onField": [
     787,
-    525,
+    527,
     46
    ],
    "baseline": "wikipedia"
   },
   "Wake Forest": {
    "official": [
-    514,
+    517,
     698,
     33
    ],
    "onField": [
-    514,
+    517,
     698,
     33
    ],
@@ -1693,12 +1693,12 @@
   },
   "Washington": {
    "official": [
-    796,
+    798,
     481,
     50
    ],
    "onField": [
-    795,
+    797,
     482,
     50
    ],
@@ -1706,13 +1706,13 @@
   },
   "Washington St.": {
    "official": [
-    589,
-    605,
+    590,
+    606,
     45
    ],
    "onField": [
-    589,
-    605,
+    590,
+    606,
     45
    ],
    "baseline": "wikipedia"
@@ -1720,12 +1720,12 @@
   "West Virginia": {
    "official": [
     796,
-    546,
+    548,
     45
    ],
    "onField": [
     796,
-    546,
+    548,
     45
    ],
    "baseline": "wikipedia"
@@ -1733,37 +1733,37 @@
   "Western Kentucky": {
    "official": [
     634,
-    443,
+    445,
     31
    ],
    "onField": [
     634,
-    443,
+    445,
     31
    ],
    "baseline": "override"
   },
   "Western Michigan": {
    "official": [
-    620,
-    495,
+    621,
+    497,
     24
    ],
    "onField": [
-    620,
-    495,
+    621,
+    497,
     24
    ],
    "baseline": "wikipedia"
   },
   "Wisconsin": {
    "official": [
-    757,
+    759,
     537,
     53
    ],
    "onField": [
-    756,
+    758,
     538,
     53
    ],
@@ -1772,12 +1772,12 @@
   "Wyoming": {
    "official": [
     579,
-    619,
+    621,
     28
    ],
    "onField": [
     579,
-    619,
+    621,
     28
    ],
    "baseline": "wikipedia"
